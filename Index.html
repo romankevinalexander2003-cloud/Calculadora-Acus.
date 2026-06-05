@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Acústica</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <div class="contenedor">
+
+        <h1>Calculadora Acústica</h1>
+        <p>
+            Ingrese una presión sonora en pascales (Pa)
+        </p>
+        <div class="grupo-formulario">
+
+            <label for="presion">
+                Presión sonora (Pa):
+            </label>
+
+            <input
+                type="number"
+                id="presion"
+                step="any"
+                placeholder="Ejemplo: 0.2">
+
+        </div>
+
+        <div>
+            <button id="btnCalcular">
+                Calcular SPL
+            </button>
+        </div>
+
+        <div id="resultado" class="resultado"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+</html>
